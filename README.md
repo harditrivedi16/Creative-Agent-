@@ -19,15 +19,15 @@ It takes a movie title and synopsis, uses GPT to describe a poster concept, and 
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
-```
+   ```
 2. Add your OpenAI API key to an .env file:
-```
-OPENAI_API_KEY=your_api_key_here
-```
+   ```
+   OPENAI_API_KEY=your_api_key_here
+   ```
 3. Run the Streamlit app:
-```
-streamlit run app.py
-```
+   ```
+   streamlit run app.py
+   ```
 ## Example Flow
 Input:
 Title: Harry Potter and the Sorcerer’s Stone
