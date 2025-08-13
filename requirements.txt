@@ -1,0 +1,11 @@
+transformers
+torch
+streamlit
+sentencepiece
+requests
+openai 
+python-dotenvopenai  
+python-dotenv
+os
+PIL
+io

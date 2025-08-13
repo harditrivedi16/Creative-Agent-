@@ -1,0 +1,7 @@
+Provider,Status Code,Result,Details
+HF Inference,404,❌ Failed,Not Found
+Fal AI,ERR,❌ Exception,"HTTPSConnectionPool(host='api.fal.ai', port=443): Max retries exceeded with url: /v1/predictions/stabilityai/stable-diffusion-v3-medium (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnect"
+Nebius,404,❌ Failed,Not Found
+Nscale,404,❌ Failed,Not Found
+Replicate,404,❌ Failed,Not Found
+Together,404,❌ Failed,Not Found
